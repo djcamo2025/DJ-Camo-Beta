@@ -1,0 +1,182 @@
+body {
+    height: 200vh;
+    background: rgb(24, 24, 24);
+    margin: 0;
+}
+
+.topcontainer {
+    width: 100%;
+    color: white;
+    font-family: Arial, sans-serif;
+        position: sticky;
+    top: 0;
+}
+
+/* Top bar */
+.topbar {
+    padding: 20px;
+    text-align: center;
+
+}
+
+.topbar h1 {
+    margin: 0;
+    font-size: 32px;
+    letter-spacing: 2px;
+    background: linear-gradient(90deg, #ff0000, #0008ff, #f2ff00, #ea00ff);
+    background-size: 400% 400%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    animation: gradientScroll 6s ease infinite;
+}
+
+@keyframes gradientScroll {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+/* Navigation bar */
+.nav {
+    margin-top: 20px;   /* FIXED */
+    background: transparent;
+    backdrop-filter: blur(10px);
+    border-radius: 30px;
+    border: 1px solid gray;
+}
+
+.nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center; /* centers menu items */
+    gap: 30px;
+}
+
+.nav ul li a {
+    color: white;
+    text-decoration: none;
+     font-size: clamp(1.rem, 5vw, 4rem);
+    padding: 15px 0;
+    display: block;
+    transition: 0.3s;
+}
+
+.nav ul li a:hover {
+    color: #000000;
+    font-weight: bold;
+}
+
+.activepage {
+    text-decoration: underline white;
+    font-weight: bold; /* optional: makes it pop */
+}
+
+
+
+
+
+
+
+
+/* Content area */
+
+.content1 {
+    margin: 40px auto;
+    width: 80%;
+    max-width: 80%;
+    background: #222222;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+/* Make images scale properly */
+img {
+    width: 100%;
+    max-width: 600px;   /* optional: keeps it from getting too huge on desktop */
+    display: block;
+    margin: 20px auto;  /* centers the image */
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Mobile scaling */
+@media (max-width: 700px) {
+    .content1 {
+        width: 90%;      /* fills more of the screen */
+        padding: 20px;
+    }
+
+    img {
+        width: 100%;
+        max-width: 100%;
+        margin: 15px auto;
+        border-radius: 10px;
+    }
+
+    h2 {
+        font-size: 10px;
+    }
+    
+}
+
+/* Text styles */
+
+h1 {
+    margin-top: 0;
+    color: #ffffff;
+    text-align: center;
+    
+}
+
+h2 {
+    margin-top: 0;
+    color: #dddddd;
+    text-align: center;
+    font-size: 40px;
+    
+}
+h3 {
+    margin-top: 0;
+    color: #aaaaaa;
+    text-align: center;
+    font-size: 30px;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #222222;
+    color: #888888;
+}
+
+
+.social-icons {
+    margin-top: 10px;
+}
+
+.social-icons a {
+    color: #888888;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 24px;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: #ffffff;
+}
